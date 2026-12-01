@@ -1,0 +1,39 @@
+.studentinfo{
+    padding:20px 100px 500px 100px;
+    background-color:rgba(250, 250, 250, 0.442)
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th, td {
+  text-align: left;
+  padding: 8px;
+}
+
+tr:nth-child(even) {
+  background-color: #D6EEEE;
+}
+tr:nth-child(odd) {
+  background-color: #f2f2f2;
+}
+
+/*Hover effect over the body rows */
+tbody tr:nth-child(Even):hover {
+  background-color: #a9cecec9;
+  transition: transform 0.2s;
+  transform: scale(1.02);
+}
+tbody tr:nth-child(odd):hover {
+  background-color: #ddd;
+   transition: transform 0.2s;
+  transform: scale(1.02);
+}
+
+th{
+  background-color: #bfbce2c3;
+  color: rgb(0, 0, 0);
+  
+}

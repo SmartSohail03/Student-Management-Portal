@@ -1,0 +1,26 @@
+.header{
+    border:2px solid black;
+    background-color:#000000;
+    height: 30px;
+    padding:20px 100px;
+    display:flex;
+    flex-direction: row;
+    justify-content:flex-start;
+    box-sizing:content-box  /* to include padding and border in element's total width and height by breaking bootstrap*/
+}
+.header a{
+    margin-right:50px;
+    text-decoration:none;
+    
+
+    color:white;
+    font-style: italic;
+    font-size: large;
+
+}
+.header-AllStudent:hover, .header-AddStudent:hover{
+    color:aqua;
+    transform: scale(1.1);
+    transform-origin: center;
+}
+

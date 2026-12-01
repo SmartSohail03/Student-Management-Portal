@@ -1,0 +1,18 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Local Spring Boot configuration
+**/application-local.properties
+
+# Generated files
+**/target/
+**/node_modules/
+**/build/
+**/dist/
