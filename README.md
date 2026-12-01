@@ -115,7 +115,7 @@ Configure the database connection through environment variables. For example, in
 
 ```powershell
 $env:DB_URL = "jdbc:mysql://localhost:3306/react_axios_demo"
-$env:DB_USERNAME = "root"
+$env:DB_USERNAME = "your_mysql_username"
 $env:DB_PASSWORD = "your_mysql_password"
 ```
 
