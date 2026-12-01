@@ -1,6 +1,6 @@
-# Student Management System — Backend
+# Student Management Portal — Backend
 
-This directory contains the Spring Boot REST API for the Student Management System. It provides endpoints to create, retrieve, update, and delete student records stored in MySQL.
+This directory contains the Spring Boot REST API for the Student Management Portal. It provides endpoints to create, retrieve, update, and delete student records stored in MySQL.
 
 ## Technology Stack
 
@@ -62,7 +62,7 @@ The configuration in `src/main/resources/application.properties` uses these envi
 | Variable | Purpose | Default |
 |---|---|---|
 | `DB_URL` | JDBC connection URL | `jdbc:mysql://localhost:3306/react_axios_demo` |
-| `DB_USERNAME` | MySQL username | `root` |
+| `DB_USERNAME` | MySQL username | No default; provide it |
 | `DB_PASSWORD` | MySQL password | No default; provide it |
 
 ### Create the Database
@@ -80,7 +80,7 @@ Run these commands in the same PowerShell window that you will use to start the 
 
 ```powershell
 $env:DB_URL = "jdbc:mysql://localhost:3306/react_axios_demo"
-$env:DB_USERNAME = "root"
+$env:DB_USERNAME = "your_mysql_username"
 $env:DB_PASSWORD = "your_mysql_password"
 ```
 

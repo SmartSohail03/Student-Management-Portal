@@ -1,6 +1,6 @@
-# Student Management System
+# Student Management Portal
 
-A full-stack Student Management System built with **React** on the frontend and **Spring Boot** on the backend. The application provides basic student record management operations: viewing, adding, editing, and deleting student records.
+A full-stack Student Management Portal built with **React** on the frontend and **Spring Boot** on the backend. The application provides basic student record management operations: viewing, adding, editing, and deleting student records.
 
 ## Project Overview
 
@@ -29,7 +29,7 @@ The frontend communicates with a REST API exposed by the Spring Boot backend. St
 ## Repository Structure
 
 ```text
-Student-Management-System/
+Student-Management-Portal/
 ├── backend/
 │   └── react_axios_demo/
 │       ├── src/
